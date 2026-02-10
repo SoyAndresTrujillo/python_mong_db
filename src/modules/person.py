@@ -25,3 +25,6 @@ class Person:
     @staticmethod
     def add(number_one, number_two):
         return number_one + number_two
+      
+# OOP
+# Encapsulation: used to private and public attributes
